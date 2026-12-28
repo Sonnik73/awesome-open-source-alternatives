@@ -1,3 +1,4 @@
+- [Pin](https://github.com/Sonnik73/Pin) - Offline personal task planner for Android and Windows with recurring tasks, reminders, habit tracking, and Markdown export.
 # Awesome Open-source Alternatives [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
 Curating the best open-source alternatives for famous apps.
